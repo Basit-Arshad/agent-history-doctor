@@ -1,0 +1,6 @@
+[
+  {"role": "user", "content": "Check a demo order."},
+  {"role": "assistant", "tool_calls": [
+    {"id": "call_01", "type": "function", "function": {"name": "get_demo_order", "arguments": "{\"id\":101}"}}
+  ]}
+]

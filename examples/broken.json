@@ -1,0 +1,12 @@
+{
+  "messages": [
+    {"role": "user", "content": "Check the status of two demo orders."},
+    {"role": "assistant", "content": null, "tool_calls": [
+      {"id": "call_01", "type": "function", "function": {"name": "get_demo_order", "arguments": "{\"id\":101}"}},
+      {"id": "call_02", "type": "function", "function": {"name": "get_demo_order", "arguments": "{\"id\":102}"}}
+    ]},
+    {"role": "tool", "tool_call_id": "call_01", "content": "{\"status\":\"shipped\"}"},
+    {"role": "tool", "tool_call_id": "call_unknown", "content": "{\"status\":\"pending\"}"},
+    {"role": "user", "content": "What happened to order 102?"}
+  ]
+}
