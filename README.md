@@ -176,6 +176,21 @@ See [DESIGN.md](DESIGN.md) for the state machine and trade-offs.
 
 ## Development
 
+### Web interface
+
+To run the optional Streamlit interface locally, from the project directory:
+
+```bash
+python -m pip install -r requirements.txt
+streamlit run streamlit_app.py
+```
+
+Choose a synthetic example, paste JSON, or upload a UTF-8 JSON file (up to
+1 MB). Do not submit confidential conversations, personal data, or credentials:
+the input is sent to the server, and downloaded reports can contain tool call IDs.
+The app processes inputs in memory and does not intentionally save or log them.
+Streamlit is an optional web dependency and is not required by the CLI or library.
+
 ```bash
 python -m pip install -e ".[dev]"
 python -m pytest -q
